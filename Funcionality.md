@@ -23,13 +23,11 @@ As mentioned in the readme, Redis is used as model cache. Suckerpunch for async 
 
 Some images of the backend:
 
-The admin:
+### The admin:
 
-![admin]()
+![admin](https://user-images.githubusercontent.com/5366444/30236099-e6f7de18-94cf-11e7-9796-99413e71fddc.png)
 
-
-
-Url Endpoints
+### Url Endpoints
 
 Initially:
 
@@ -44,7 +42,7 @@ After 4 access, being served by redis and access updated async with suckerpunch 
 To check code quality:
 
 
-![Rubycritic overall result](https://lh6.googleusercontent.com/9niycOfzkP_I7Rxoi7uHktkwWF6XGcImO3iUopnX6tk41vyF7nGKoYzrAXZ9jN1AsJz6yfuJdVzrP7k=w2820-h1460-rw)
+![Rubycritic overall result](https://user-images.githubusercontent.com/5366444/30236037-ad72eea4-94ce-11e7-852b-195308861079.png)
 
 
 Code Smells
@@ -53,6 +51,17 @@ Code Smells
 
 
 The whole report can be generated running `rubycritic` in the root of the project.
+
+### Brakeman report:
+
+![brakeman](https://user-images.githubusercontent.com/5366444/30236123-4237a038-94d0-11e7-81d2-1e7c5b891f0d.png)
+
+
+### Coverage
+
+Using simplecov, it's 50 %, because of time was not able to raise it higher.
+
+![](https://user-images.githubusercontent.com/5366444/30236150-86349a48-94d0-11e7-8b50-c0bb7bb77ec2.png)
 ***
 
 
@@ -87,3 +96,24 @@ Going to the 2nd tab, we have shorten urls. We are gonna use this long URL:
 Before getting the nice url
 
 ![](https://user-images.githubusercontent.com/5366444/30236034-ad652cce-94ce-11e7-9ddc-e8d3c7efb414.png)
+
+
+Getting the nice and short url:
+
+![somewhat](https://user-images.githubusercontent.com/5366444/30236036-ad721e66-94ce-11e7-81d8-d69803f7dab1.png)
+
+Validating that the short url actually maps to the long one:
+
+![](https://user-images.githubusercontent.com/5366444/30236035-ad721d08-94ce-11e7-88de-cf20675b58ba.png)
+
+It does:
+
+![works](https://user-images.githubusercontent.com/5366444/30236038-ad7370ea-94ce-11e7-9711-7a7fd63999ee.png)
+
+
+## Top 100
+
+Its just a table with top 100 ORD ASC, and added a refresh button.
+
+![table](https://user-images.githubusercontent.com/5366444/30236039-ad75046e-94ce-11e7-8d62-afb7c551bbd9.png)
+
