@@ -56,7 +56,9 @@ The whole report can be generated running `rubycritic` in the root of the projec
 
 # Frontend
 
-The frontend was built with Angular 4, angular-cli and ngx-bootstrap.
+The frontend was built with Angular 4, angular-cli and ngx-bootstrap. The page is hosted with Netilify since are just static files.
+
+The page is divided in three sections, _bot_, _top 100_, and _get my short url_
 
 
 
