@@ -25,17 +25,19 @@ Some images of the backend:
 
 The admin:
 
-![admin](https://lh5.googleusercontent.com/fF0Csm65S7Cs9TNCvY6KUzDsQx61EdtKlUMJUlqdEVBzTgBzL1ybCrZEADm4x6gez64KmwzKuDYiIWg=w2820-h1460-rw)
+![admin]()
+
+
 
 Url Endpoints
 
 Initially:
 
-![url endpoint](https://drive.google.com/file/d/0B54MA3T98-YBbkROS3IwWTU2N2s/view)
+![url endpoint](https://user-images.githubusercontent.com/5366444/30236028-ad4f567e-94ce-11e7-8ef7-2e741aad3e44.png)
 
-After 4 access, being served by redis and access updated by :
+After 4 access, being served by redis and access updated async with suckerpunch :
 
-![endpoint](https://lh4.googleusercontent.com/nP0JU9Wwbd5zUgK4JEghRVBGV5zZSjILpkqcRFpbfc0NCcThwUQUbxZWgI5IrLMRJnWblT3C6xHZhtQ=w2820-h1460-rw)
+![endpoint](https://user-images.githubusercontent.com/5366444/30236029-ad568322-94ce-11e7-9ac4-a276805cb665.png)
 
 ### Rubycritic
 
@@ -47,7 +49,7 @@ To check code quality:
 
 Code Smells
 
-![Code Smells](https://lh5.googleusercontent.com/ug47TRRP2Bu4HRJjJLp4AZQejazy5J6SuFDrn_Jtn-HBK5KgGb8UDh48agRIRW8GrkOMUNwtJcCzVxc=w2820-h1460-rw)
+![Code Smells](https://user-images.githubusercontent.com/5366444/30236027-ad393a38-94ce-11e7-84ca-fd3ff3583f7e.png)
 
 
 The whole report can be generated running `rubycritic` in the root of the project.
@@ -60,6 +62,28 @@ The frontend was built with Angular 4, angular-cli and ngx-bootstrap. The page i
 
 The page is divided in three sections, _bot_, _top 100_, and _get my short url_
 
+## Bot
+
+Going to the bot section (3rd tab)
+
+![Before talking with bot](https://user-images.githubusercontent.com/5366444/30236030-ad57185a-94ce-11e7-80f0-9c367511210a.png)
+
+Bot working
+
+![bot working](https://user-images.githubusercontent.com/5366444/30236032-ad586ca0-94ce-11e7-958b-4270d71baeec.png)
+
+Bot's response
+
+![response](https://user-images.githubusercontent.com/5366444/30236031-ad57464a-94ce-11e7-8642-58940a40e3f5.png)
+
+## Short Urls
+
+Going to the 2nd tab, we have shorten urls. We are gonna use this long URL:
 
 
+![long url](https://user-images.githubusercontent.com/5366444/30236033-ad5ad4c2-94ce-11e7-8ad8-51c8376d09f4.png)
 
+
+Before getting the nice url
+
+![](https://user-images.githubusercontent.com/5366444/30236034-ad652cce-94ce-11e7-9ddc-e8d3c7efb414.png)
